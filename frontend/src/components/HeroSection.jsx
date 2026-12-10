@@ -22,7 +22,7 @@ export default function HeroSection({ profile }) {
           <h1 className="hero-title">
             Hi, I&apos;m <span>Nagesh</span>
             <br />
-            from Andhra Pradesh
+            from India
           </h1>
           <p className="hero-subtitle">{profile.subHeadline}</p>
 
