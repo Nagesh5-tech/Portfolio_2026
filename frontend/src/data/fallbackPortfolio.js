@@ -46,7 +46,7 @@ export const FALLBACK_PORTFOLIO = {
       institution: 'Rajeev Gandhi Memorial College of Engineering and Technology',
       degree: 'Bachelor of Technology in Computer Science and Engineering',
       period: '2020 - 2025',
-      location: 'Nandyal, Andhra Pradesh',
+      location: 'Nandyal, India',
       score: 'CGPA: 7.0 / 10.0',
       displayOrder: 1
     },
