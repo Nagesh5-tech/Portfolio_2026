@@ -1,0 +1,20 @@
+# Build outputs & dependencies
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+# Local secrets & environment overrides
+backend/src/main/resources/application-local.properties
+.env
+.env.local
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+
+# Local upgrade tooling
+.github/modernize/

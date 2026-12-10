@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0f2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <circle cx="140" cy="90" r="130" fill="#38bdf8" opacity="0.14"/>
+  <circle cx="670" cy="370" r="150" fill="#ff004f" opacity="0.12"/>
+  <rect x="64" y="54" width="672" height="342" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <rect x="64" y="54" width="672" height="44" rx="18" fill="#1e293b"/>
+  <circle cx="96" cy="76" r="7" fill="#ef4444"/>
+  <circle cx="120" cy="76" r="7" fill="#f59e0b"/>
+  <circle cx="144" cy="76" r="7" fill="#22c55e"/>
+  <text x="180" y="81" fill="#94a3b8" font-family="monospace" font-size="14">Hibernate SessionFactory · JDBC · MySQL CRUD Engine</text>
+  <rect x="96" y="124" width="292" height="108" rx="12" fill="#162033" stroke="#38bdf8" stroke-opacity="0.38"/>
+  <text x="118" y="158" fill="#38bdf8" font-family="sans-serif" font-size="14" font-weight="700">ORM Entity Modeling</text>
+  <text x="118" y="182" fill="#cbd5e1" font-family="sans-serif" font-size="12">Hibernate Annotations &amp; Wrapper Types</text>
+  <text x="118" y="204" fill="#cbd5e1" font-family="sans-serif" font-size="12">Null-safe Database Mapping</text>
+  <rect x="412" y="124" width="292" height="108" rx="12" fill="#162033" stroke="#ff004f" stroke-opacity="0.4"/>
+  <text x="434" y="158" fill="#fda4af" font-family="sans-serif" font-size="14" font-weight="700">Session &amp; JDBC Lifecycle</text>
+  <text x="434" y="182" fill="#cbd5e1" font-family="sans-serif" font-size="12">Explicit Transaction Boundaries</text>
+  <text x="434" y="204" fill="#cbd5e1" font-family="sans-serif" font-size="12">Deterministic Resource Closure</text>
+  <rect x="96" y="254" width="608" height="112" rx="12" fill="#0b1220" stroke="#334155"/>
+  <text x="120" y="294" fill="#f8fafc" font-family="sans-serif" font-size="24" font-weight="800">Employee Management System</text>
+  <text x="120" y="324" fill="#94a3b8" font-family="sans-serif" font-size="14">Java · Hibernate ORM · MySQL · JDBC · OOP</text>
+  <rect x="572" y="292" width="108" height="36" rx="8" fill="#0284c7"/>
+  <text x="594" y="315" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="700">BACKEND</text>
+</svg>

@@ -36,7 +36,7 @@ $env:DB_PASSWORD="your_mysql_password"
 cd backend
 mvn spring-boot:run
 ```
-The API runs on `http://localhost:8080`.
+The API runs on `http://localhost:9090` (avoiding port `8080`, which Oracle TNSLSNR uses on some Windows machines).
 
 ### 3. Start the React.js Frontend
 ```powershell
@@ -44,5 +44,5 @@ cd frontend
 npm.cmd install
 npm.cmd run dev
 ```
-The frontend runs on `http://localhost:5173` and proxies `/api` requests to `http://localhost:8080`.
+The frontend runs on `http://localhost:5173` and proxies `/api` requests to `http://localhost:9090`.
 "# Portfolio_2026" 
